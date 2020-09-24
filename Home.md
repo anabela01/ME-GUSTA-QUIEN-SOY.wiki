@@ -5,4 +5,5 @@ Desarrollaremos una aplicación que será dirigida a adolescentes con baja autoe
 [INTEGRANTES](...)
 
 •ANABELA MUNZON MOGUEA
+
 •MARICELA MORENO PALACIOS
